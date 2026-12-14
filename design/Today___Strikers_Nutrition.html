@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today — Strikers Nutrition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="479511fa317e6be4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A13516',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C24D2C',
+        'on-primary-container': '#FFF8F6',
+        'secondary': '#006B5C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#90F1DC',
+        'on-secondary-container': '#007060',
+        'tertiary': '#00627E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#007C9F',
+        'on-tertiary-container': '#F3FAFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F4',
+        'on-background': '#211A14',
+        'surface': '#FFF8F4',
+        'surface-dim': '#E4D8CD',
+        'surface-bright': '#FFF8F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1E6',
+        'surface-container': '#F9ECE1',
+        'surface-container-high': '#F3E6DB',
+        'surface-container-highest': '#EDE0D6',
+        'on-surface': '#211A14',
+        'surface-variant': '#FCDBD3',
+        'on-surface-variant': '#58423C',
+        'outline': '#8B716A',
+        'outline-variant': '#DFC0B8',
+        'inverse-surface': '#362F28',
+        'inverse-on-surface': '#FCEEE4',
+        'inverse-primary': '#FFB5A1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'clay': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-base': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'surface-enter': '240ms',
+        'chart-bar': '320ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'chart-bar': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chart-bar': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .clay-card {
+      box-shadow: 0 14px 28px -6px rgba(139, 113, 106, 0.22), inset 0 3px 6px rgba(255, 255, 255, 0.92), inset 0 -3px 8px rgba(196, 174, 158, 0.24);
+    }
+    .clay-card-primary {
+      box-shadow: 0 16px 32px -8px rgba(161, 53, 22, 0.36), inset 0 3px 6px rgba(255, 255, 255, 0.32), inset 0 -4px 10px rgba(105, 28, 7, 0.28);
+    }
+    .clay-well {
+      box-shadow: inset 0 3px 6px rgba(139, 113, 106, 0.2), inset 0 -2px 4px rgba(255, 255, 255, 0.8);
+    }
+    .clay-pill-active {
+      box-shadow: 0 6px 14px -3px rgba(139, 113, 106, 0.25), inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+    .clay-dock {
+      box-shadow: 0 18px 36px -6px rgba(139, 113, 106, 0.3), inset 0 3px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 6px rgba(196, 174, 158, 0.22);
+    }
+    .clay-fab {
+      box-shadow: 0 12px 24px -4px rgba(161, 53, 22, 0.42), inset 0 3px 5px rgba(255, 255, 255, 0.4), inset 0 -3px 6px rgba(105, 28, 7, 0.28);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col px-page-margin pt-gutter-xl pb-28 gap-gutter-lg relative">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Strikers Nutrition</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Min-jun Park</h1>
+      </div>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="clay-pill-active inline-flex items-center gap-gutter-xs px-gutter-base py-gutter-sm rounded-full bg-surface-container-lowest text-primary font-body text-label-md shrink-0">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">sports_martial_arts</span>
+        <span data-design-text-token="label-md">-68kg Class</span>
+      </button>
+    </header>
+
+    <!-- Training / Rest Day Segmented Toggle -->
+    <section aria-label="Training mode">
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Daily intensity mode" class="clay-well grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-high">
+          <button role="tab" id="mode-training" aria-selected="true" tabindex="0" onclick="setDayMode(&#39;training&#39;)" class="clay-pill-active py-gutter-sm px-gutter-base rounded-full bg-surface-container-lowest text-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95">
+            <span data-design-text-token="label-lg">Training Day</span>
+          </button>
+          <button role="tab" id="mode-rest" aria-selected="false" tabindex="-1" onclick="setDayMode(&#39;rest&#39;)" class="py-gutter-sm px-gutter-base rounded-full text-on-surface-variant font-body text-label-lg transition-colors duration-press hover:text-on-surface">
+            <span data-design-text-token="label-lg">Rest Day</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Compact Calorie Progress Pod -->
+    <section aria-label="Daily calorie budget">
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Daily Calories</span>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span id="cal-consumed" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface tabular-nums">1,770</span>
+              <span id="cal-target" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">/ 2,450 kcal</span>
+            </div>
+          </div>
+          <div class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container shrink-0">
+            <span id="cal-left" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">680 left</span>
+          </div>
+        </div>
+
+        <!-- Claymorphic Inset Progress Track -->
+        <div class="clay-well w-full h-4 rounded-full bg-surface-container-high p-0.5 overflow-hidden">
+          <div id="cal-bar" class="h-full rounded-full bg-primary-container transition-transform duration-chart-bar ease-chart-bar" style="width: 72%;"></div>
+        </div>
+
+        <div class="flex items-center justify-between text-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Sparring Burn: <strong class="font-mono text-on-surface tabular-nums">540 kcal</strong></span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Weigh-in: <strong class="font-mono text-secondary tabular-nums">67.4 kg</strong></span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Prominent Scan Food Clay Hero Action Card -->
+    <section aria-label="Scan food quick action">
+      <a href="../scan-food/ScanFood.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="clay-card-primary bg-primary rounded-clay p-gutter-xl flex items-center justify-between gap-gutter-base transition-transform duration-press ease-press active:scale-95">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Scan Food &amp; Macros</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary text-pretty">Instant calories, fat, and carbs from your camera.</p>
+        </div>
+        <div class="w-14 h-14 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 clay-card">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">photo_camera</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Side-by-Side Carbs / Fat / Protein Clay Gauges -->
+    <section aria-label="Macronutrient breakdown" class="grid grid-cols-3 gap-gutter-md items-stretch">
+      <!-- Carbs -->
+      <article class="clay-card bg-surface-container-lowest rounded-xl p-gutter-base flex flex-col justify-between gap-gutter-sm h-full">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Carbs</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">215g</span>
+          <span id="carbs-target" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">of 310g</span>
+        </div>
+        <div class="clay-well w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+          <div class="h-full rounded-full bg-secondary" style="width: 69%;"></div>
+        </div>
+      </article>
+
+      <!-- Fat -->
+      <article class="clay-card bg-surface-container-lowest rounded-xl p-gutter-base flex flex-col justify-between gap-gutter-sm h-full">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Fat</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">48g</span>
+          <span id="fat-target" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">of 65g</span>
+        </div>
+        <div class="clay-well w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+          <div class="h-full rounded-full bg-tertiary" style="width: 74%;"></div>
+        </div>
+      </article>
+
+      <!-- Protein -->
+      <article class="clay-card bg-surface-container-lowest rounded-xl p-gutter-base flex flex-col justify-between gap-gutter-sm h-full">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Protein</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">132g</span>
+          <span id="protein-target" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">of 165g</span>
+        </div>
+        <div class="clay-well w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+          <div class="h-full rounded-full bg-primary" style="width: 80%;"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Daily Calorie Trend Chart Card -->
+    <section aria-label="Daily calorie trend">
+      <article class="clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-base">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Daily Calorie Trend</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">7-day intake vs. 2,450 kcal goal</p>
+          </div>
+          <a href="../calorie-analytics/CalorieAnalytics.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-primary font-body text-label-md">
+            <span data-design-text-token="label-md">Details</span>
+          </a>
+        </div>
+
+        <!-- Sculpted Clay Bar Chart -->
+        <div class="grid grid-cols-7 gap-gutter-sm items-end h-32 pt-gutter-sm">
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[78%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">M</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[86%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">T</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[68%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">W</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[92%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">T</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[82%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">F</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-secondary-container h-[74%]"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant">S</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-md bg-primary-container h-[72%] clay-btn-primary"></div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-primary">Today</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Next Scheduled Taekwondo Meal -->
+    <section aria-label="Next scheduled meal">
+      <article class="clay-card bg-surface-container-lowest rounded-clay p-gutter-base flex items-center gap-gutter-base">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA19k88SZXHHO4wCvMO7Tw0C9vxMhieAOmdUp8eRFxqTRvKZktRXwRatfuFOxJKmWvZ6jhekQOnw9aw2wDh3bXiUkT9x8UU8TyZjlCGuNHMxsi0exRnB5ZH7qjlfijfmESOQtB5g0bNLiAxPrKT4uca31sgXV_nifGEmKaBGWTZdOrrgXVbdEVlfNjCl4sqQbleNgUAWT2zv4CMLz3DdYONBHyCmwW7hUoj1FKHtikPGfMQ0RN6ZBgB" alt="Post-Sparring Beef Bibimbap Bowl" class="w-20 h-20 rounded-lg object-cover shrink-0" data-stitch-original-src="c00924f3090bf3ac===../../images/meal_bibimbap.jpg">
+        <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-secondary">Post-Sparring · 19:30</span>
+          <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Beef Bibimbap Bowl</h3>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums text-balance">640 kcal · 68g C · 16g F</p>
+        </div>
+        <a href="../diet-plan/DietPlan.html" aria-label="View diet plan" class="w-10 h-10 rounded-full bg-surface-container-low text-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </article>
+    </section>
+
+    <!-- Floating Claymorphic Bottom Pill Dock -->
+    <nav aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[350px] z-30">
+      <div class="clay-dock bg-surface-container-lowest rounded-full px-gutter-base py-gutter-sm flex items-center justify-between">
+        <a href="../today-dashboard/TodayDashboard.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-variant text-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Today</span>
+        </a>
+        <a href="../diet-plan/DietPlan.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Diet Plan</span>
+        </a>
+        <a href="../scan-food/ScanFood.html" aria-label="Scan Food" class="clay-fab -mt-6 w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-transform duration-press ease-press active:scale-95">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">photo_camera</span>
+        </a>
+        <a href="../calorie-analytics/CalorieAnalytics.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Analytics</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function setDayMode(mode) {
+      const trainingBtn = document.getElementById('mode-training');
+      const restBtn = document.getElementById('mode-rest');
+      const targetEl = document.getElementById('cal-target');
+      const leftEl = document.getElementById('cal-left');
+      const barEl = document.getElementById('cal-bar');
+      const carbsEl = document.getElementById('carbs-target');
+      const fatEl = document.getElementById('fat-target');
+      const proteinEl = document.getElementById('protein-target');
+
+      if (mode === 'training') {
+        trainingBtn.setAttribute('aria-selected', 'true');
+        trainingBtn.className = 'clay-pill-active py-gutter-sm px-gutter-base rounded-full bg-surface-container-lowest text-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95';
+        restBtn.setAttribute('aria-selected', 'false');
+        restBtn.className = 'py-gutter-sm px-gutter-base rounded-full text-on-surface-variant font-body text-label-lg transition-colors duration-press hover:text-on-surface';
+        targetEl.textContent = '/ 2,450 kcal';
+        leftEl.textContent = '680 left';
+        barEl.style.width = '72%';
+        carbsEl.textContent = 'of 310g';
+        fatEl.textContent = 'of 65g';
+        proteinEl.textContent = 'of 165g';
+      } else {
+        restBtn.setAttribute('aria-selected', 'true');
+        restBtn.className = 'clay-pill-active py-gutter-sm px-gutter-base rounded-full bg-surface-container-lowest text-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95';
+        trainingBtn.setAttribute('aria-selected', 'false');
+        trainingBtn.className = 'py-gutter-sm px-gutter-base rounded-full text-on-surface-variant font-body text-label-lg transition-colors duration-press hover:text-on-surface';
+        targetEl.textContent = '/ 1,950 kcal';
+        leftEl.textContent = '180 left';
+        barEl.style.width = '91%';
+        carbsEl.textContent = 'of 210g';
+        fatEl.textContent = 'of 55g';
+        proteinEl.textContent = 'of 155g';
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scan Food — Strikers Nutrition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="479511fa317e6be4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A13516',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C24D2C',
+        'on-primary-container': '#FFF8F6',
+        'secondary': '#006B5C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#90F1DC',
+        'on-secondary-container': '#007060',
+        'tertiary': '#00627E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#007C9F',
+        'on-tertiary-container': '#F3FAFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F4',
+        'on-background': '#211A14',
+        'surface': '#FFF8F4',
+        'surface-dim': '#E4D8CD',
+        'surface-bright': '#FFF8F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1E6',
+        'surface-container': '#F9ECE1',
+        'surface-container-high': '#F3E6DB',
+        'surface-container-highest': '#EDE0D6',
+        'on-surface': '#211A14',
+        'surface-variant': '#FCDBD3',
+        'on-surface-variant': '#58423C',
+        'outline': '#8B716A',
+        'outline-variant': '#DFC0B8',
+        'inverse-surface': '#362F28',
+        'inverse-on-surface': '#FCEEE4',
+        'inverse-primary': '#FFB5A1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'clay': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-base': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'surface-enter': '240ms',
+        'chart-bar': '320ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'chart-bar': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chart-bar': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .clay-card {
+      box-shadow: 0 14px 28px -6px rgba(139, 113, 106, 0.22), inset 0 3px 6px rgba(255, 255, 255, 0.92), inset 0 -3px 8px rgba(196, 174, 158, 0.24);
+    }
+    .clay-btn-primary {
+      box-shadow: 0 10px 20px -4px rgba(161, 53, 22, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.35), inset 0 -3px 6px rgba(105, 28, 7, 0.25);
+    }
+    .clay-well {
+      box-shadow: inset 0 3px 6px rgba(139, 113, 106, 0.2), inset 0 -2px 4px rgba(255, 255, 255, 0.8);
+    }
+    .clay-pill-active {
+      box-shadow: 0 6px 14px -3px rgba(139, 113, 106, 0.25), inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col px-page-margin pt-gutter-xl pb-gutter-xl gap-gutter-lg">
+
+    <!-- Contextual Task Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../today-dashboard/TodayDashboard.html" aria-label="Back to Today" class="clay-pill-active inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface transition-transform duration-press ease-press active:scale-95">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">AI Food Scanner</h1>
+      <button type="button" aria-label="Toggle flash" class="clay-pill-active inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface transition-transform duration-press ease-press active:scale-95">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">flash_on</span>
+      </button>
+    </header>
+
+    <!-- Camera Viewfinder Pod -->
+    <section aria-label="Food camera viewfinder">
+      <div class="clay-card relative rounded-clay overflow-hidden bg-surface-container-lowest p-gutter-sm">
+        <div class="relative rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCy9ub7EzalubOcRoVLHGo8bGkI1ps0Rz3g4_QRoH8qDkBJv4e4Cb-AHHL5FmMNxQhRmE98WN737KPkEuEWyrOwgBPIUpDj9jwzic7pi2beX-0mPUNTkWwNAq6sV4qETjRLjlidaHeXXp6kFDHNpvBWNeuJwCWGMTVwgXtaET4KAOZodeOotQ9-kG9BhCV-NmC0BDmasZdd6bd2baXZ4xOE7KBr-ZWDIaLbG9Xj-ZhGV9JYEryXjZm_k5zI" alt="Scanned Grilled Salmon Quinoa Bowl" class="w-full h-60 object-cover" data-stitch-original-src="b98fbd65982a0b13===../../images/scan_salmon_bowl.jpg">
+
+          <!-- Detection Pill Overlay -->
+          <div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest rounded-full px-gutter-base py-gutter-sm flex items-center justify-between gap-gutter-sm clay-pill-active">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-[18px] text-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface truncate">Salmon Quinoa Bowl</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary shrink-0 tabular-nums">98% match</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scanned Calories, Fat, and Carbs Result Card -->
+    <section aria-label="Scanned nutrition breakdown">
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Detected Nutrition</span>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span id="scan-kcal" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-primary tabular-nums">590</span>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface-variant">kcal</span>
+            </div>
+          </div>
+
+          <!-- Portion Multiplier Pills -->
+          <div class="clay-well flex items-center gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-high">
+            <button type="button" onclick="setPortion(0.5, this)" class="portion-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm">0.5x</button>
+            <button type="button" onclick="setPortion(1.0, this)" class="portion-btn clay-pill-active px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-primary font-mono text-mono-sm">1.0x</button>
+            <button type="button" onclick="setPortion(1.5, this)" class="portion-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm">1.5x</button>
+          </div>
+        </header>
+
+        <!-- Carbs, Fat, Protein Progress Rows -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Carbs</span>
+              <span id="scan-carbs" data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums">54g</span>
+            </div>
+            <div class="clay-well w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full rounded-full bg-secondary" style="width: 62%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Fat</span>
+              <span id="scan-fat" data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary tabular-nums">18g</span>
+            </div>
+            <div class="clay-well w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full rounded-full bg-tertiary" style="width: 38%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Protein</span>
+              <span id="scan-protein" data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">46g</span>
+            </div>
+            <div class="clay-well w-full h-3 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full rounded-full bg-primary" style="width: 78%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <button id="add-scan-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="confirmScan()" class="clay-btn-primary w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-base rounded-md bg-primary text-on-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Add to Today&#39;s Plan</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+  </div>
+
+  <script>
+    const base = { kcal: 590, carbs: 54, fat: 18, protein: 46 };
+    function setPortion(mult, btn) {
+      document.querySelectorAll('.portion-btn').forEach(el => {
+        el.className = 'portion-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm';
+      });
+      btn.className = 'portion-btn clay-pill-active px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-primary font-mono text-mono-sm';
+      document.getElementById('scan-kcal').textContent = Math.round(base.kcal * mult);
+      document.getElementById('scan-carbs').textContent = Math.round(base.carbs * mult) + 'g';
+      document.getElementById('scan-fat').textContent = Math.round(base.fat * mult) + 'g';
+      document.getElementById('scan-protein').textContent = Math.round(base.protein * mult) + 'g';
+    }
+    function confirmScan() {
+      const btn = document.getElementById('add-scan-btn');
+      btn.querySelector('span:last-child').textContent = 'Added to Today';
+      btn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-base rounded-md bg-secondary text-on-secondary font-body text-label-lg';
+    }
+  </script>
+
+
+</body></html>

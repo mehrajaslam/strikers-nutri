@@ -1,0 +1,6 @@
+{
+  "name": "Strikers Nutrition",
+  "description": "Taekwondo athlete nutrition tracker, AI food macro scanner, daily diet planner, and calorie analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Plan — Strikers Nutrition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="479511fa317e6be4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A13516',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C24D2C',
+        'on-primary-container': '#FFF8F6',
+        'secondary': '#006B5C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#90F1DC',
+        'on-secondary-container': '#007060',
+        'tertiary': '#00627E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#007C9F',
+        'on-tertiary-container': '#F3FAFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F4',
+        'on-background': '#211A14',
+        'surface': '#FFF8F4',
+        'surface-dim': '#E4D8CD',
+        'surface-bright': '#FFF8F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1E6',
+        'surface-container': '#F9ECE1',
+        'surface-container-high': '#F3E6DB',
+        'surface-container-highest': '#EDE0D6',
+        'on-surface': '#211A14',
+        'surface-variant': '#FCDBD3',
+        'on-surface-variant': '#58423C',
+        'outline': '#8B716A',
+        'outline-variant': '#DFC0B8',
+        'inverse-surface': '#362F28',
+        'inverse-on-surface': '#FCEEE4',
+        'inverse-primary': '#FFB5A1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'clay': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-base': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'surface-enter': '240ms',
+        'chart-bar': '320ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'chart-bar': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chart-bar': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .clay-card {
+      box-shadow: 0 14px 28px -6px rgba(139, 113, 106, 0.22), inset 0 3px 6px rgba(255, 255, 255, 0.92), inset 0 -3px 8px rgba(196, 174, 158, 0.24);
+    }
+    .clay-btn-primary {
+      box-shadow: 0 10px 20px -4px rgba(161, 53, 22, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.35), inset 0 -3px 6px rgba(105, 28, 7, 0.25);
+    }
+    .clay-pill-active {
+      box-shadow: 0 6px 14px -3px rgba(139, 113, 106, 0.25), inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+    .clay-dock {
+      box-shadow: 0 18px 36px -6px rgba(139, 113, 106, 0.3), inset 0 3px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 6px rgba(196, 174, 158, 0.22);
+    }
+    .clay-fab {
+      box-shadow: 0 12px 24px -4px rgba(161, 53, 22, 0.42), inset 0 3px 5px rgba(255, 255, 255, 0.4), inset 0 -3px 6px rgba(105, 28, 7, 0.28);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col px-page-margin pt-gutter-xl pb-28 gap-gutter-lg relative">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Taekwondo Fueling</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Daily Diet Plan</h1>
+      </div>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="clay-pill-active inline-flex items-center gap-gutter-xs px-gutter-base py-gutter-sm rounded-full bg-surface-container-lowest text-primary font-body text-label-md shrink-0">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">sports_martial_arts</span>
+        <span data-design-text-token="label-md">-68kg Class</span>
+      </button>
+    </header>
+
+    <!-- Daily Target Summary Strip -->
+    <section aria-label="Plan macro targets">
+      <div class="clay-card bg-surface-container-low rounded-xl p-gutter-base grid grid-cols-4 gap-gutter-sm text-center">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">2,450</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">kcal</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums">310g</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Carbs</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary tabular-nums">65g</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Fat</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">165g</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Protein</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meal Timing Filter Chips -->
+    <section aria-label="Meal filters" class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+      <button type="button" onclick="filterMeals(&#39;all&#39;, this)" class="meal-filter clay-pill-active px-gutter-base py-gutter-sm rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md shrink-0">
+        <span data-design-text-token="label-md">All Meals</span>
+      </button>
+      <button type="button" onclick="filterMeals(&#39;pre&#39;, this)" class="meal-filter clay-pill-active px-gutter-base py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface font-body text-label-md shrink-0">
+        <span data-design-text-token="label-md">Pre-Training</span>
+      </button>
+      <button type="button" onclick="filterMeals(&#39;post&#39;, this)" class="meal-filter clay-pill-active px-gutter-base py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface font-body text-label-md shrink-0">
+        <span data-design-text-token="label-md">Post-Sparring</span>
+      </button>
+    </section>
+
+    <!-- Meal Plan Cards -->
+    <main class="flex flex-col gap-gutter-lg">
+
+      <!-- Meal 1: Pre-Training -->
+      <article data-meal-type="pre" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="meal-card clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-base">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVbzMauK5gDwnA1anZ6Tff8kPP4nof_2JZ_OyQydpw8Fz0kXRiNfMPwsVQqM8vm0AjCPj8tK5aBozRzXDc7-nKB2tOMGacerf7gbZZfbstvbGS7rhKAKcRANkk29ML7tlIfLff7pcagmsTECk3an7Vv9vNBRD5hMAStRt-QAZSsItVM0fGGi7H110Nr06N7qC_r4ew8e_h26pM44V31-pgU4QbJiaaCJcDEya0A7dtu4h3gMQx4KVLmbGDqA" alt="Sweet Potato and Greek Yogurt Bowl" class="w-20 h-20 rounded-lg object-cover shrink-0" data-stitch-original-src="62846363f08d0ce4===../../images/meal_sweet_potato.jpg">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-secondary">Pre-Training · 08:00</span>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Sweet Potato &amp; Yogurt Bowl</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Fast-digesting morning energy before footwork drills.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-sm bg-surface-container-low rounded-lg p-gutter-md text-center">
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums block">480</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">kcal</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums block">64g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Carbs</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary tabular-nums block">11g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Fat</span>
+          </div>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-secondary inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            Logged at 08:15
+          </span>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="openSwapSheet(0)" class="px-gutter-base py-gutter-sm rounded-md bg-surface-container-low text-on-surface font-body text-label-md">
+              <span data-design-text-token="label-md">Swap</span>
+            </button>
+            <button type="button" onclick="toggleLog(this)" class="px-gutter-lg py-gutter-sm rounded-md bg-surface-container-high text-on-surface-variant font-body text-label-md">
+              <span data-design-text-token="label-md">Undo</span>
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <!-- Meal 2: Midday Fuel -->
+      <article data-meal-type="pre" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="meal-card clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-base">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrALM4yFSkXm79GLSinWL6FsoQHVyuCf3D6VnG_xO8UFVc4f41XrUC1mGGx9CmFVWG4P3Pc9gHU2yS6YWy8qBKYFk02V0XjjQJRNc1RMYLdh4nn3u9OqP-iHskoH-TKdBUCgo5x3YfRNnEn07hvr1SEzUSYbGUhOtyhLOX8mgv6dPSwpZjviibp1ErllLbcStrfxotJN-YN5LTcdAtJ3BuXd-qaaGfsHesREEUuo-4glblnwg-BhJuus" alt="Grilled Mackerel and Brown Rice" class="w-20 h-20 rounded-lg object-cover shrink-0" data-stitch-original-src="c020b5d51a57f9a8===../../images/meal_mackerel.jpg">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-tertiary">Midday Fuel · 13:00</span>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Grilled Mackerel &amp; Rice</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Omega-3 recovery fats with steamed brown rice.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-sm bg-surface-container-low rounded-lg p-gutter-md text-center">
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums block">650</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">kcal</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums block">72g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Carbs</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary tabular-nums block">21g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Fat</span>
+          </div>
+        </div>
+        <footer class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-secondary inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            Logged at 13:10
+          </span>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="openSwapSheet(1)" class="px-gutter-base py-gutter-sm rounded-md bg-surface-container-low text-on-surface font-body text-label-md">
+              <span data-design-text-token="label-md">Swap</span>
+            </button>
+            <button type="button" onclick="toggleLog(this)" class="px-gutter-lg py-gutter-sm rounded-md bg-surface-container-high text-on-surface-variant font-body text-label-md">
+              <span data-design-text-token="label-md">Undo</span>
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <!-- Meal 3: Post-Sparring -->
+      <article data-meal-type="post" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="meal-card clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-base">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA19k88SZXHHO4wCvMO7Tw0C9vxMhieAOmdUp8eRFxqTRvKZktRXwRatfuFOxJKmWvZ6jhekQOnw9aw2wDh3bXiUkT9x8UU8TyZjlCGuNHMxsi0exRnB5ZH7qjlfijfmESOQtB5g0bNLiAxPrKT4uca31sgXV_nifGEmKaBGWTZdOrrgXVbdEVlfNjCl4sqQbleNgUAWT2zv4CMLz3DdYONBHyCmwW7hUoj1FKHtikPGfMQ0RN6ZBgB" alt="Post-Sparring Beef Bibimbap Bowl" class="w-20 h-20 rounded-lg object-cover shrink-0" data-stitch-original-src="c00924f3090bf3ac===../../images/meal_bibimbap.jpg">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary">Post-Sparring · 19:30</span>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Beef Bibimbap Bowl</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Glycogen reload with lean beef and soft egg.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-sm bg-surface-container-low rounded-lg p-gutter-md text-center">
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums block">640</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">kcal</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums block">68g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Carbs</span>
+          </div>
+          <div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary tabular-nums block">16g</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Fat</span>
+          </div>
+        </div>
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button type="button" onclick="openSwapSheet(2)" class="px-gutter-lg py-gutter-sm rounded-md bg-surface-container-low text-on-surface font-body text-label-lg">
+            <span data-design-text-token="label-lg">Swap Meal</span>
+          </button>
+          <button type="button" onclick="toggleLog(this)" class="clay-btn-primary px-gutter-xl py-gutter-sm rounded-md bg-primary text-on-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95">
+            <span data-design-text-token="label-lg">Log Meal</span>
+          </button>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Floating Claymorphic Bottom Pill Dock -->
+    <nav aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[350px] z-30">
+      <div class="clay-dock bg-surface-container-lowest rounded-full px-gutter-base py-gutter-sm flex items-center justify-between">
+        <a href="../today-dashboard/TodayDashboard.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Today</span>
+        </a>
+        <a href="../diet-plan/DietPlan.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-variant text-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant_menu</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Diet Plan</span>
+        </a>
+        <a href="../scan-food/ScanFood.html" aria-label="Scan Food" class="clay-fab -mt-6 w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-transform duration-press ease-press active:scale-95">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">photo_camera</span>
+        </a>
+        <a href="../calorie-analytics/CalorieAnalytics.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Analytics</span>
+        </a>
+      </div>
+    </nav>
+    <!-- Interactive Claymorphic Meal-Swap Sheet -->
+    <div id="meal-swap-sheet" hidden class="fixed inset-0 z-40 flex items-end justify-center bg-on-surface/35">
+      <div class="w-full max-w-[390px] clay-card bg-surface-container-lowest rounded-t-clay p-gutter-xl flex flex-col gap-gutter-base">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-secondary">Taekwondo Macro Match</span>
+            <h2 id="swap-sheet-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Swap Meal</h2>
+          </div>
+          <button type="button" onclick="closeSwapSheet()" aria-label="Close meal swap sheet" class="clay-pill-active inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low text-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="swap-options" class="flex flex-col gap-gutter-sm">
+          <button type="button" onclick="applySwap(&#39;Teriyaki Salmon &amp; Quinoa&#39;, &#39;Omega-3 rich recovery bowl with steamed greens.&#39;, 590, 54, 18)" class="clay-pill-active text-left bg-surface-container-low rounded-xl p-gutter-base flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Teriyaki Salmon &amp; Quinoa</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">590 kcal · 54g C · 18g F</span>
+            </div>
+            <span data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-body text-label-md shrink-0">Select</span>
+          </button>
+
+          <button type="button" onclick="applySwap(&#39;Spicy Chicken &amp; Sweet Potato&#39;, &#39;Lean protein with slow-release complex carbs.&#39;, 610, 62, 14)" class="clay-pill-active text-left bg-surface-container-low rounded-xl p-gutter-base flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Spicy Chicken &amp; Sweet Potato</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">610 kcal · 62g C · 14g F</span>
+            </div>
+            <span data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-body text-label-md shrink-0">Select</span>
+          </button>
+
+          <button type="button" onclick="applySwap(&#39;Tofu &amp; Buckwheat Noodle Bowl&#39;, &#39;Light plant-based glycogen reload before weigh-in.&#39;, 560, 70, 12)" class="clay-pill-active text-left bg-surface-container-low rounded-xl p-gutter-base flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Tofu &amp; Buckwheat Noodle Bowl</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">560 kcal · 70g C · 12g F</span>
+            </div>
+            <span data-design-text-token="label-md" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-body text-label-md shrink-0">Select</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let activeSwapIndex = 0;
+
+    function filterMeals(type, btn) {
+      document.querySelectorAll('.meal-filter').forEach(el => {
+        el.className = 'meal-filter clay-pill-active px-gutter-base py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface font-body text-label-md shrink-0';
+      });
+      btn.className = 'meal-filter clay-pill-active px-gutter-base py-gutter-sm rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md shrink-0';
+
+      document.querySelectorAll('.meal-card').forEach(card => {
+        if (type === 'all' || card.dataset.mealType === type) {
+          card.removeAttribute('hidden');
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function toggleLog(btn) {
+      const span = btn.querySelector('span');
+      if (span.textContent.trim() === 'Log Meal') {
+        span.textContent = 'Logged';
+        btn.className = 'px-gutter-xl py-gutter-sm rounded-md bg-secondary-container text-on-secondary-container font-body text-label-lg';
+      } else {
+        span.textContent = 'Log Meal';
+        btn.className = 'clay-btn-primary px-gutter-xl py-gutter-sm rounded-md bg-primary text-on-primary font-body text-label-lg transition-transform duration-press ease-press active:scale-95';
+      }
+    }
+
+    function openSwapSheet(index) {
+      activeSwapIndex = index;
+      const cards = document.querySelectorAll('.meal-card');
+      const title = cards[index].querySelector('h2').textContent;
+      document.getElementById('swap-sheet-title').textContent = 'Swap ' + title;
+      document.getElementById('meal-swap-sheet').removeAttribute('hidden');
+    }
+
+    function closeSwapSheet() {
+      document.getElementById('meal-swap-sheet').setAttribute('hidden', '');
+    }
+
+    function applySwap(newTitle, newDesc, kcal, carbs, fat) {
+      const card = document.querySelectorAll('.meal-card')[activeSwapIndex];
+      card.querySelector('h2').textContent = newTitle;
+      card.querySelector('p').textContent = newDesc;
+      const macroBlocks = card.querySelectorAll('.font-mono.text-mono-md');
+      macroBlocks[0].textContent = kcal;
+      macroBlocks[1].textContent = carbs + 'g';
+      macroBlocks[2].textContent = fat + 'g';
+      closeSwapSheet();
+    }
+  </script>
+
+
+</body></html>

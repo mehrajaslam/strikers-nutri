@@ -1,0 +1,278 @@
+{
+  "entities": {
+    "AthleteProfile": {
+      "title": "AthleteProfile",
+      "description": "Private nutrition targets, weight class, and daily readiness metrics for a Strikers Nutrition athlete.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the athlete owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "athleteName": {
+          "type": "string",
+          "description": "Display name of the athlete.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "weightClass": {
+          "type": "string",
+          "description": "Taekwondo competition weight division.",
+          "enum": ["-58kg Class", "-68kg Class", "-80kg Class", "+80kg Class"],
+          "maxLength": 30
+        },
+        "dayMode": {
+          "type": "string",
+          "description": "Daily fueling intensity mode.",
+          "enum": ["training", "rest"],
+          "maxLength": 16
+        },
+        "currentWeightKg": {
+          "type": "number",
+          "description": "Current weigh-in weight in kilograms."
+        },
+        "targetWeightKg": {
+          "type": "number",
+          "description": "Division weigh-in ceiling in kilograms."
+        },
+        "sparringBurnKcal": {
+          "type": "number",
+          "description": "Estimated sparring energy expenditure in kcal."
+        },
+        "hydrationLiters": {
+          "type": "number",
+          "description": "Fluid intake logged today in liters."
+        },
+        "hydrationGoalLiters": {
+          "type": "number",
+          "description": "Daily fluid intake goal in liters."
+        },
+        "electrolyteServings": {
+          "type": "number",
+          "description": "Electrolyte servings consumed for Taekwondo training sessions."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "athleteName",
+        "weightClass",
+        "dayMode",
+        "currentWeightKg",
+        "targetWeightKg",
+        "sparringBurnKcal",
+        "hydrationLiters",
+        "hydrationGoalLiters",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MealEntry": {
+      "title": "MealEntry",
+      "description": "A scheduled diet-plan meal or AI-scanned food item for the athlete.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the meal owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "description": "Meal or food title.",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "description": {
+          "type": "string",
+          "description": "Short nutrition note for the meal.",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "timingCategory": {
+          "type": "string",
+          "description": "Training timing filter category.",
+          "enum": ["pre", "post"],
+          "maxLength": 16
+        },
+        "timingLabel": {
+          "type": "string",
+          "description": "Display timing label such as Pre-Training · 08:00.",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "imageKey": {
+          "type": "string",
+          "description": "Local image asset identifier.",
+          "maxLength": 60
+        },
+        "calories": {
+          "type": "number",
+          "description": "Meal energy in kcal."
+        },
+        "carbs": {
+          "type": "number",
+          "description": "Carbohydrates in grams."
+        },
+        "fat": {
+          "type": "number",
+          "description": "Fat in grams."
+        },
+        "protein": {
+          "type": "number",
+          "description": "Protein in grams."
+        },
+        "logged": {
+          "type": "boolean",
+          "description": "Whether the meal has been consumed and logged today."
+        },
+        "loggedAtLabel": {
+          "type": "string",
+          "description": "Timestamp label when logged, or empty string if unlogged.",
+          "maxLength": 40
+        },
+        "sortOrder": {
+          "type": "number",
+          "description": "Display ordering index."
+        },
+        "source": {
+          "type": "string",
+          "description": "Origin of the meal entry.",
+          "enum": ["plan", "scan"],
+          "maxLength": 16
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "description",
+        "timingCategory",
+        "timingLabel",
+        "imageKey",
+        "calories",
+        "carbs",
+        "fat",
+        "protein",
+        "logged",
+        "loggedAtLabel",
+        "sortOrder",
+        "source",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DailyLog": {
+      "title": "DailyLog",
+      "description": "Daily aggregated intake and readiness entry for calorie analytics.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the log owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "ISO date key YYYY-MM-DD.",
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "dayLabel": {
+          "type": "string",
+          "description": "Short label for chart axis.",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "calories": {
+          "type": "number",
+          "description": "Total calories consumed for the day."
+        },
+        "goalCalories": {
+          "type": "number",
+          "description": "Calorie target for the day."
+        },
+        "carbs": {
+          "type": "number",
+          "description": "Total carbohydrates in grams."
+        },
+        "fat": {
+          "type": "number",
+          "description": "Total fat in grams."
+        },
+        "protein": {
+          "type": "number",
+          "description": "Total protein in grams."
+        },
+        "weightKg": {
+          "type": "number",
+          "description": "Recorded weigh-in weight in kg."
+        },
+        "hydrationLiters": {
+          "type": "number",
+          "description": "Recorded hydration in liters."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "dateKey",
+        "dayLabel",
+        "calories",
+        "goalCalories",
+        "carbs",
+        "fat",
+        "protein",
+        "weightKg",
+        "hydrationLiters",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/AthleteProfile" },
+      "description": "Private athlete nutrition profile and readiness preferences."
+    },
+    "/users/{userId}/meals/{mealId}": {
+      "schema": { "$ref": "#/entities/MealEntry" },
+      "description": "Athlete scheduled meals and scanned food entries."
+    },
+    "/users/{userId}/dailyLogs/{dayId}": {
+      "schema": { "$ref": "#/entities/DailyLog" },
+      "description": "Historical daily calorie, macro, weigh-in, and hydration logs."
+    }
+  }
+}

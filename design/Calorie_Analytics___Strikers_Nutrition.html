@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calorie Analytics — Strikers Nutrition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="479511fa317e6be4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A13516',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C24D2C',
+        'on-primary-container': '#FFF8F6',
+        'secondary': '#006B5C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#90F1DC',
+        'on-secondary-container': '#007060',
+        'tertiary': '#00627E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#007C9F',
+        'on-tertiary-container': '#F3FAFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F4',
+        'on-background': '#211A14',
+        'surface': '#FFF8F4',
+        'surface-dim': '#E4D8CD',
+        'surface-bright': '#FFF8F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1E6',
+        'surface-container': '#F9ECE1',
+        'surface-container-high': '#F3E6DB',
+        'surface-container-highest': '#EDE0D6',
+        'on-surface': '#211A14',
+        'surface-variant': '#FCDBD3',
+        'on-surface-variant': '#58423C',
+        'outline': '#8B716A',
+        'outline-variant': '#DFC0B8',
+        'inverse-surface': '#362F28',
+        'inverse-on-surface': '#FCEEE4',
+        'inverse-primary': '#FFB5A1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'clay': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-base': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'surface-enter': '240ms',
+        'chart-bar': '320ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'chart-bar': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chart-bar': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .clay-card {
+      box-shadow: 0 14px 28px -6px rgba(139, 113, 106, 0.22), inset 0 3px 6px rgba(255, 255, 255, 0.92), inset 0 -3px 8px rgba(196, 174, 158, 0.24);
+    }
+    .clay-well {
+      box-shadow: inset 0 3px 6px rgba(139, 113, 106, 0.2), inset 0 -2px 4px rgba(255, 255, 255, 0.8);
+    }
+    .clay-pill-active {
+      box-shadow: 0 6px 14px -3px rgba(139, 113, 106, 0.25), inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+    .clay-dock {
+      box-shadow: 0 18px 36px -6px rgba(139, 113, 106, 0.3), inset 0 3px 6px rgba(255, 255, 255, 0.95), inset 0 -3px 6px rgba(196, 174, 158, 0.22);
+    }
+    .clay-fab {
+      box-shadow: 0 12px 24px -4px rgba(161, 53, 22, 0.42), inset 0 3px 5px rgba(255, 255, 255, 0.4), inset 0 -3px 6px rgba(105, 28, 7, 0.28);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col px-page-margin pt-gutter-xl pb-28 gap-gutter-lg relative">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Performance Metrics</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Calorie Analytics</h1>
+      </div>
+
+      <!-- Timeframe Pills -->
+      <div class="clay-well flex items-center gap-gutter-xs p-gutter-xs rounded-full bg-surface-container-high">
+        <button type="button" onclick="setRange(&#39;7D&#39;, this)" class="range-btn clay-pill-active px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-primary font-mono text-mono-sm">7D</button>
+        <button type="button" onclick="setRange(&#39;14D&#39;, this)" class="range-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm">14D</button>
+        <button type="button" onclick="setRange(&#39;30D&#39;, this)" class="range-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm">30D</button>
+      </div>
+    </header>
+
+    <!-- Hero Daily Calorie Intake vs Target Chart -->
+    <section aria-label="Daily calorie analytics chart">
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-base">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Daily Average</span>
+            <span id="avg-kcal" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface tabular-nums">2,310 kcal</span>
+          </div>
+          <span id="avg-delta" data-design-text-token="mono-sm" class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums shrink-0">-140 vs goal</span>
+        </div>
+
+        <!-- Smooth SVG Area + Line Chart -->
+        <div class="w-full pt-gutter-sm">
+          <svg viewBox="0 0 320 130" class="w-full h-36 overflow-visible" role="img" aria-label="Daily calories trend line chart">
+            <defs>
+              <linearGradient id="clayAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#C24D2C" stop-opacity="0.28"></stop>
+                <stop offset="100%" stop-color="#C24D2C" stop-opacity="0.02"></stop>
+              </linearGradient>
+            </defs>
+            <!-- Target dashed line -->
+            <line x1="0" y1="32" x2="320" y2="32" stroke="#006B5C" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.6"></line>
+            <!-- Area fill -->
+            <path d="M 10 56 C 45 48, 60 36, 95 42 C 130 48, 150 24, 185 30 C 220 36, 245 50, 275 40 L 310 46 L 310 112 L 10 112 Z" fill="url(#clayAreaGrad)"></path>
+            <!-- Smooth curve -->
+            <path d="M 10 56 C 45 48, 60 36, 95 42 C 130 48, 150 24, 185 30 C 220 36, 245 50, 275 40 L 310 46" fill="none" stroke="#A13516" stroke-width="3.5" stroke-linecap="round"></path>
+            <!-- Data points -->
+            <circle cx="10" cy="56" r="4.5" fill="#FFFFFF" stroke="#A13516" stroke-width="3"></circle>
+            <circle cx="95" cy="42" r="4.5" fill="#FFFFFF" stroke="#A13516" stroke-width="3"></circle>
+            <circle cx="185" cy="30" r="5" fill="#A13516" stroke="#FFFFFF" stroke-width="2.5"></circle>
+            <circle cx="275" cy="40" r="4.5" fill="#FFFFFF" stroke="#A13516" stroke-width="3"></circle>
+            <circle cx="310" cy="46" r="4.5" fill="#FFFFFF" stroke="#A13516" stroke-width="3"></circle>
+          </svg>
+          <div class="flex items-center justify-between px-gutter-xs text-on-surface-variant">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm">Mon</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm">Wed</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-primary">Thu (2,480)</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm">Sat</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm">Sun</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Macro Distribution Card -->
+    <section aria-label="Macro distribution">
+      <article class="clay-card bg-surface-container-lowest rounded-clay p-gutter-xl flex flex-col gap-gutter-base">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Macro Distribution</h2>
+        <div class="flex items-center gap-gutter-xl">
+          <!-- SVG Ring -->
+          <svg viewBox="0 0 100 100" class="w-24 h-24 shrink-0" role="img" aria-label="Macro split ring">
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#F3E6DB" stroke-width="14"></circle>
+            <!-- Carbs 50% -->
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#006B5C" stroke-width="14" stroke-dasharray="119 239" stroke-dashoffset="0" transform="rotate(-90 50 50)" stroke-linecap="round"></circle>
+            <!-- Protein 28% -->
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#A13516" stroke-width="14" stroke-dasharray="66 239" stroke-dashoffset="-124" transform="rotate(-90 50 50)" stroke-linecap="round"></circle>
+            <!-- Fat 22% -->
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#00627E" stroke-width="14" stroke-dasharray="48 239" stroke-dashoffset="-195" transform="rotate(-90 50 50)" stroke-linecap="round"></circle>
+          </svg>
+
+          <div class="flex flex-col gap-gutter-sm flex-1">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface">
+                <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+                <span data-design-text-token="body-md">Carbs</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">50%</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface">
+                <span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+                <span data-design-text-token="body-md">Protein</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">28%</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface">
+                <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+                <span data-design-text-token="body-md">Fat</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">22%</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Weigh-In & Hydration Readiness -->
+    <section aria-label="Weigh-in and hydration readiness" class="grid grid-cols-2 gap-gutter-md items-stretch">
+      <article class="clay-card bg-surface-container-lowest rounded-xl p-gutter-base flex flex-col justify-between gap-gutter-sm h-full">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Weigh-In Weight</span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">67.4 kg</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary">0.6 kg under limit</span>
+      </article>
+      <article class="clay-card bg-surface-container-lowest rounded-xl p-gutter-base flex flex-col justify-between gap-gutter-sm h-full">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant">Hydration</span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">2.6 L</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-tertiary">Goal: 3.0 L daily</span>
+      </article>
+    </section>
+
+    <!-- Floating Claymorphic Bottom Pill Dock -->
+    <nav aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[350px] z-30">
+      <div class="clay-dock bg-surface-container-lowest rounded-full px-gutter-base py-gutter-sm flex items-center justify-between">
+        <a href="../today-dashboard/TodayDashboard.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Today</span>
+        </a>
+        <a href="../diet-plan/DietPlan.html" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Diet Plan</span>
+        </a>
+        <a href="../scan-food/ScanFood.html" aria-label="Scan Food" class="clay-fab -mt-6 w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-transform duration-press ease-press active:scale-95">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">photo_camera</span>
+        </a>
+        <a href="../calorie-analytics/CalorieAnalytics.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-variant text-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm">Analytics</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function setRange(range, btn) {
+      document.querySelectorAll('.range-btn').forEach(el => {
+        el.className = 'range-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-mono text-mono-sm';
+      });
+      btn.className = 'range-btn clay-pill-active px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-primary font-mono text-mono-sm';
+      const avgEl = document.getElementById('avg-kcal');
+      const deltaEl = document.getElementById('avg-delta');
+      if (range === '7D') {
+        avgEl.textContent = '2,310 kcal';
+        deltaEl.textContent = '-140 vs goal';
+      } else if (range === '14D') {
+        avgEl.textContent = '2,390 kcal';
+        deltaEl.textContent = '-60 vs goal';
+      } else {
+        avgEl.textContent = '2,420 kcal';
+        deltaEl.textContent = '-30 vs goal';
+      }
+    }
+  </script>
+
+
+</body></html>
